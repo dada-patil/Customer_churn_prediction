@@ -26,16 +26,20 @@ FEATURES = NUMERIC + CATEGORICAL
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
-html,body,[class*="css"]{font-family:'DM Sans',sans-serif}
-.stApp{background:#f4f7fb}.block-container{max-width:1320px;padding-top:2rem;padding-bottom:3rem}
-[data-testid="stSidebar"]{background:#15243d}[data-testid="stSidebar"] *{color:#f4f7ff}
-.hero{background:linear-gradient(115deg,#15243d,#244d75);padding:27px 32px;border-radius:18px;color:white;margin:0 0 24px}
-.hero h1{color:white;font-size:30px;letter-spacing:-.04em;margin:0 0 5px}.hero p{color:#cad8e8;margin:0;font-size:14px}
-.eyebrow{color:#80d4c0;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:9px}
-.stForm,[data-testid="stMetric"],[data-testid="stDataFrame"]{background:white;border:1px solid #e3eaf2;border-radius:13px;padding:12px}
-div.stButton>button,div.stFormSubmitButton>button{border:0;border-radius:9px;background:#176b91;color:white;font-weight:700;min-height:43px}
-div.stButton>button:hover,div.stFormSubmitButton>button:hover{background:#124d71;color:white}
-.foot{text-align:center;color:#8390a2;font-size:11px;padding:20px}
+html,body,[class*="css"]{font-family:'DM Sans',sans-serif;color:#172b4d}
+.stApp{background:#edf3f9}.block-container{max-width:1320px;padding-top:2rem;padding-bottom:3rem}
+[data-testid="stSidebar"]{background:#102a43}[data-testid="stSidebar"] *{color:#f7fbff}
+[data-testid="stSidebar"] [data-testid="stFileUploader"]{background:#183c59;border:1px solid #52718b;border-radius:12px;padding:10px}
+.hero{background:linear-gradient(115deg,#102a43,#176b87);padding:30px 34px;border-radius:18px;color:#fff;margin:0 0 24px;box-shadow:0 8px 24px #102a4326}
+.hero h1{color:#fff;font-size:32px;letter-spacing:-.04em;margin:0 0 7px}.hero p{color:#e4f1f7;margin:0;font-size:15px}
+.eyebrow{color:#8af0d1;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.stForm,[data-testid="stMetric"],[data-testid="stDataFrame"]{background:#fff;border:1px solid #cbd9e6;border-radius:13px;padding:14px}
+[data-testid="stMetricLabel"],[data-testid="stWidgetLabel"]{color:#203b5a;font-weight:700}
+[data-testid="stMetricValue"]{color:#102a43;font-weight:800}
+div[data-baseweb="select"]>div,div[data-baseweb="input"]>div{background:#fff;border-color:#8299ad}
+div.stButton>button,div.stFormSubmitButton>button,div[data-testid="stDownloadButton"]>button{border:0;border-radius:9px;background:#075985;color:#fff;font-weight:700;min-height:45px}
+div.stButton>button:hover,div.stFormSubmitButton>button:hover,div[data-testid="stDownloadButton"]>button:hover{background:#0c3f5d;color:#fff;border:0}
+.foot{text-align:center;color:#40566e;font-size:12px;font-weight:700;padding:24px 16px;border-top:1px solid #cbd9e6;margin-top:28px}
 </style>
 """, unsafe_allow_html=True)
 
@@ -254,4 +258,4 @@ else:
     st.write("The app looks for `model_pipeline.pkl` next to this script. If it is not present, the app can train the same pipeline from `Telecom_Churn.csv` or a training CSV uploaded in the sidebar.")
     st.code("streamlit run telco_churn_app.py", language="bash")
 
-st.markdown('<div class="foot">CHURNSIGNAL · MODEL-ASSISTED ESTIMATES · REVIEW WITH CUSTOMER CONTEXT</div>', unsafe_allow_html=True)
+st.markdown('<div class="foot">CHURNSIGNAL · MODEL-ASSISTED ESTIMATES · REVIEW WITH CUSTOMER CONTEXT<br>— Vijay Patil</div>', unsafe_allow_html=True)
